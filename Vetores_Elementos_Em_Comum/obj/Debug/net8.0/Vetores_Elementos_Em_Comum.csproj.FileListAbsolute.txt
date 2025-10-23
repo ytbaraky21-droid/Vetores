@@ -1,0 +1,15 @@
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\bin\Debug\net8.0\Vetores_Elementos_Em_Comum.exe
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\bin\Debug\net8.0\Vetores_Elementos_Em_Comum.deps.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\bin\Debug\net8.0\Vetores_Elementos_Em_Comum.runtimeconfig.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\bin\Debug\net8.0\Vetores_Elementos_Em_Comum.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\bin\Debug\net8.0\Vetores_Elementos_Em_Comum.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\obj\Debug\net8.0\Vetores_Elementos_Em_Comum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\obj\Debug\net8.0\Vetores_Elementos_Em_Comum.AssemblyInfoInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\obj\Debug\net8.0\Vetores_Elementos_Em_Comum.AssemblyInfo.cs
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\obj\Debug\net8.0\Vetores_Elementos_Em_Comum.csproj.CoreCompileInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\obj\Debug\net8.0\Vetores_Elementos_Em_Comum.sourcelink.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\obj\Debug\net8.0\Vetores_Elementos_Em_Comum.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\obj\Debug\net8.0\refint\Vetores_Elementos_Em_Comum.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\obj\Debug\net8.0\Vetores_Elementos_Em_Comum.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\obj\Debug\net8.0\Vetores_Elementos_Em_Comum.genruntimeconfig.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Elementos_Em_Comum\Vetores_Elementos_Em_Comum\obj\Debug\net8.0\ref\Vetores_Elementos_Em_Comum.dll

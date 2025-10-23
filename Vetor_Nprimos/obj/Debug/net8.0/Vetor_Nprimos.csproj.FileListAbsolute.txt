@@ -1,0 +1,15 @@
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\bin\Debug\net8.0\Vetor_Nprimos.exe
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\bin\Debug\net8.0\Vetor_Nprimos.deps.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\bin\Debug\net8.0\Vetor_Nprimos.runtimeconfig.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\bin\Debug\net8.0\Vetor_Nprimos.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\bin\Debug\net8.0\Vetor_Nprimos.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\obj\Debug\net8.0\Vetor_Nprimos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\obj\Debug\net8.0\Vetor_Nprimos.AssemblyInfoInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\obj\Debug\net8.0\Vetor_Nprimos.AssemblyInfo.cs
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\obj\Debug\net8.0\Vetor_Nprimos.csproj.CoreCompileInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\obj\Debug\net8.0\Vetor_Nprimos.sourcelink.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\obj\Debug\net8.0\Vetor_Nprimos.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\obj\Debug\net8.0\refint\Vetor_Nprimos.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\obj\Debug\net8.0\Vetor_Nprimos.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\obj\Debug\net8.0\Vetor_Nprimos.genruntimeconfig.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetor_Nprimos\Vetor_Nprimos\obj\Debug\net8.0\ref\Vetor_Nprimos.dll

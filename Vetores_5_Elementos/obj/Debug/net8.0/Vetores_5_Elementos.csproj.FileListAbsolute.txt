@@ -1,0 +1,15 @@
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\bin\Debug\net8.0\Vetores_5_Elementos.exe
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\bin\Debug\net8.0\Vetores_5_Elementos.deps.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\bin\Debug\net8.0\Vetores_5_Elementos.runtimeconfig.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\bin\Debug\net8.0\Vetores_5_Elementos.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\bin\Debug\net8.0\Vetores_5_Elementos.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\obj\Debug\net8.0\Vetores_5_Elementos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\obj\Debug\net8.0\Vetores_5_Elementos.AssemblyInfoInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\obj\Debug\net8.0\Vetores_5_Elementos.AssemblyInfo.cs
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\obj\Debug\net8.0\Vetores_5_Elementos.csproj.CoreCompileInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\obj\Debug\net8.0\Vetores_5_Elementos.sourcelink.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\obj\Debug\net8.0\Vetores_5_Elementos.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\obj\Debug\net8.0\refint\Vetores_5_Elementos.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\obj\Debug\net8.0\Vetores_5_Elementos.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\obj\Debug\net8.0\Vetores_5_Elementos.genruntimeconfig.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_5_Elementos\Vetores_5_Elementos\obj\Debug\net8.0\ref\Vetores_5_Elementos.dll

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sarad.SAKURAUHIHA2024\\source\\repos\\Vetores_Elementos_Em_Comum\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DED5F8F4-E399-4FEA-922F-F332569CDEE5}|Vetores_Elementos_Em_Comum\\Vetores_Elementos_Em_Comum.csproj|c:\\users\\sarad.sakurauhiha2024\\source\\repos\\vetores_elementos_em_comum\\vetores_elementos_em_comum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED5F8F4-E399-4FEA-922F-F332569CDEE5}|Vetores_Elementos_Em_Comum\\Vetores_Elementos_Em_Comum.csproj|solutionrelative:vetores_elementos_em_comum\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sarad.SAKURAUHIHA2024\\source\\repos\\Vetores_Elementos_Em_Comum\\Vetores_Elementos_Em_Comum\\Program.cs",
+              "RelativeDocumentMoniker": "Vetores_Elementos_Em_Comum\\Program.cs",
+              "ToolTip": "C:\\Users\\sarad.SAKURAUHIHA2024\\source\\repos\\Vetores_Elementos_Em_Comum\\Vetores_Elementos_Em_Comum\\Program.cs",
+              "RelativeToolTip": "Vetores_Elementos_Em_Comum\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T16:21:55.447Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

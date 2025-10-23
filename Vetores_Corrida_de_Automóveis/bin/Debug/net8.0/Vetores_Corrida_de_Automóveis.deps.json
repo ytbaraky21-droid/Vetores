@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Vetores_Corrida_de_Automóveis/1.0.0": {
+        "runtime": {
+          "Vetores_Corrida_de_Automóveis.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Vetores_Corrida_de_Automóveis/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

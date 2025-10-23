@@ -1,0 +1,15 @@
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\bin\Debug\net8.0\Vetores_Corrida_de_Automóveis.exe
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\bin\Debug\net8.0\Vetores_Corrida_de_Automóveis.deps.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\bin\Debug\net8.0\Vetores_Corrida_de_Automóveis.runtimeconfig.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\bin\Debug\net8.0\Vetores_Corrida_de_Automóveis.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\bin\Debug\net8.0\Vetores_Corrida_de_Automóveis.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\obj\Debug\net8.0\Vetores_Corrida_de_Automóveis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\obj\Debug\net8.0\Vetores_Corrida_de_Automóveis.AssemblyInfoInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\obj\Debug\net8.0\Vetores_Corrida_de_Automóveis.AssemblyInfo.cs
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\obj\Debug\net8.0\Vetores_Corrida_de_Automóveis.csproj.CoreCompileInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\obj\Debug\net8.0\Vetores_Corrida_de_Automóveis.sourcelink.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\obj\Debug\net8.0\Vetores_Corrida_de_Automóveis.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\obj\Debug\net8.0\refint\Vetores_Corrida_de_Automóveis.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\obj\Debug\net8.0\Vetores_Corrida_de_Automóveis.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\obj\Debug\net8.0\Vetores_Corrida_de_Automóveis.genruntimeconfig.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\Vetores_Corrida_de_Automóveis\Vetores_Corrida_de_Automóveis\obj\Debug\net8.0\ref\Vetores_Corrida_de_Automóveis.dll
